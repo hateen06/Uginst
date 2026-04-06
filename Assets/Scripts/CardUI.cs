@@ -192,8 +192,10 @@ public class CardUI : MonoBehaviour,
                 player.UseCard(cardData);
         }
 
-        // TODO: 오브젝트 풀링으로 교체 예정
-        Destroy(gameObject);
+        if (CardPool.Instance != null)
+            CardPool.Instance.ReleaseCard(gameObject);
+        else
+            gameObject.SetActive(false);
     }
 
     private void ReturnToHand()

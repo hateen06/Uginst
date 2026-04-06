@@ -17,9 +17,20 @@ public class SlashEffect : MonoBehaviour
         _spriteRenderer = GetComponent<SpriteRenderer>();
     }
 
+    private void OnEnable()
+    {
+        _timer = 0f;
+
+        if (_spriteRenderer != null)
+        {
+            Color c = _spriteRenderer.color;
+            c.a = 1f;
+            _spriteRenderer.color = c;
+        }
+    }
+
     private void Update()
     {
-        // deltaTime 곱해서 프레임 수에 관계없이 일정 속도
         transform.Translate(Vector3.right * moveSpeed * Time.deltaTime);
 
         _timer += Time.deltaTime;
@@ -34,7 +45,10 @@ public class SlashEffect : MonoBehaviour
 
         if (_timer >= lifetime)
         {
-            Destroy(gameObject);
+            if (CardPool.Instance != null)
+                CardPool.Instance.ReleaseSlash(gameObject);
+            else
+                gameObject.SetActive(false);
         }
     }
 }

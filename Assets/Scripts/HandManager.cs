@@ -3,9 +3,6 @@ using UnityEngine;
 
 public class HandManager : MonoBehaviour
 {
-    [Header("카드 프리팹")]
-    [SerializeField] private GameObject cardPrefab;
-
     [Header("손패 레이아웃")]
     [SerializeField] private float arcRadius = 800f;
     [SerializeField] private float maxArcAngle = 30f;
@@ -26,19 +23,19 @@ public class HandManager : MonoBehaviour
 
     public void AddCard(CardData data)
     {
-        if (cardPrefab == null)
+        if (CardPool.Instance == null)
         {
-            Debug.LogError("[HandManager] cardPrefab이 비어있음!");
+            Debug.LogError("[HandManager] CardPool.Instance가 없음!");
             return;
         }
 
-        GameObject cardObj = Instantiate(cardPrefab, transform);
+        GameObject cardObj = CardPool.Instance.GetCard(transform, Vector3.zero);
         CardUI cardUI = cardObj.GetComponent<CardUI>();
 
         if (cardUI == null)
         {
             Debug.LogError("[HandManager] cardPrefab에 CardUI 컴포넌트가 없음!");
-            Destroy(cardObj);
+            CardPool.Instance.ReleaseCard(cardObj);
             return;
         }
 
@@ -62,10 +59,7 @@ public class HandManager : MonoBehaviour
         foreach (var card in _hand)
         {
             if (card != null && card.gameObject != null)
-            {
-                // TODO: 오브젝트 풀링으로 최적화 예정
-                Destroy(card.gameObject);
-            }
+                CardPool.Instance?.ReleaseCard(card.gameObject);
         }
         _hand.Clear();
     }
