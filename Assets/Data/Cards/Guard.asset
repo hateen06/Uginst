@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32346a4c47d88149b8ae5d10550a921, type: 3}
+  m_Name: Guard
+  m_EditorClassIdentifier: Assembly-CSharp::CardData
+  cardName: "\uAC00\uB4DC"
+  cardType: 1
+  description: "\uBC29\uC5B4 \uD0DC\uC138\uB97C \uCDE8\uD574 \uD53C\uD574\uB97C \uC904\uC778\uB2E4."
+  cost: 1
+  basePower: 5
+  cardImage: {fileID: -4090053982231554789, guid: 63713ad99d1efea4bbccb3f4e74c6115, type: 3}
