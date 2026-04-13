@@ -913,7 +913,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2
@@ -1621,6 +1621,8 @@ MonoBehaviour:
   manaText: {fileID: 207666915}
   staggerText: {fileID: 1351319736}
   staggerOverlay: {fileID: 0}
+  burnIcon: {fileID: 0}
+  burnText: {fileID: 0}
   barLerpSpeed: 5
 --- !u!1 &475807348
 GameObject:
@@ -4438,6 +4440,8 @@ MonoBehaviour:
   handManager: {fileID: 2012922912}
   playerStatus: {fileID: 170926610}
   enemyStatus: {fileID: 159296513}
+  clashManager: {fileID: 0}
+  useClashSystem: 1
 --- !u!4 &1656204553
 Transform:
   m_ObjectHideFlags: 0
@@ -4803,6 +4807,8 @@ MonoBehaviour:
   manaText: {fileID: 2073242237}
   staggerText: {fileID: 1585304496}
   staggerOverlay: {fileID: 0}
+  burnIcon: {fileID: 0}
+  burnText: {fileID: 0}
   barLerpSpeed: 5
 --- !u!1 &1735417750
 GameObject:
@@ -5407,7 +5413,7 @@ MonoBehaviour:
   m_spriteAsset: {fileID: 0}
   m_tintAllSprites: 0
   m_StyleSheet: {fileID: 0}
-  m_TextStyleHashCode: 0
+  m_TextStyleHashCode: -1183493901
   m_overrideHtmlColors: 0
   m_faceColor:
     serializedVersion: 2

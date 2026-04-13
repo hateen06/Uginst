@@ -17,4 +17,10 @@ MonoBehaviour:
   description: "\uBD88\uAF43\uC744 \uB450\uB978 \uAC80\uC73C\uB85C \uC801\uC744 \uBCA0\uC5B4\uB0B8\uB2E4."
   cost: 1
   basePower: 8
+  speedMin: 3
+  speedMax: 6
+  coinCount: 2
+  coinPower: 3
+  burnPotency: 1
+  burnCount: 1
   cardImage: {fileID: -5413877452003664172, guid: a1dd99d9a277135448eb6657edd33990, type: 3}

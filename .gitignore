@@ -76,7 +76,10 @@ crashlytics-build.properties
 
 # === 프로젝트 제외 ===
 Docs/
-Screenshots/
+# 포트폴리오용 대표 이미지 1장만 추적
+Screenshots/*
+!Screenshots/
+!Screenshots/screenshot.png
 Assets/TextMesh Pro/Examples & Extras/
 Assets/TextMesh Pro/Examples & Extras.meta
 Assets/Art/Characters/Enemy/ANIMATION_SETUP.md
